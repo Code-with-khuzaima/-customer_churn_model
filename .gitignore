@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+churn_distribution.png
+cleaned_churn.csv
+encoded_churn.csv
