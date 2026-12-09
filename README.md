@@ -61,15 +61,3 @@ Open `http://127.0.0.1:5000` in a browser. The form uses the encoded numeric fea
 ## Model results
 
 The final model is a gradient-boosting classifier. In this project run, it achieved approximately **81% test accuracy**. Accuracy alone should not be used as the only business decision measure; recall, precision, and the classification report are printed during training as well.
-
-## GitHub notes
-
-The trained model files are included so the web app can start immediately after cloning. Temporary Python cache files, generated charts, and intermediate CSV files are excluded through `.gitignore`.
-
-## Dataset
-
-The project uses the public IBM Telco Customer Churn dataset. Please check the dataset's original license and attribution requirements before redistributing it.
-
-## LinkedIn post example
-
-> Built an end-to-end Customer Churn Prediction project using Python, pandas, scikit-learn, XGBoost-compatible gradient boosting, and Flask. The project includes cleaning, EDA, categorical encoding, model evaluation, saved model artifacts, and a web interface for predictions. Check out the code on GitHub: YOUR_LINK_HERE
