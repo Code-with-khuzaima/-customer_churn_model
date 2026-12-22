@@ -17,11 +17,7 @@ An end-to-end machine-learning project that predicts whether a telecom customer 
 
 Use Python 3.10 or newer.
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd customer_churn_project
-python -m venv .venv
-```
+
 
 Activate the environment:
 
